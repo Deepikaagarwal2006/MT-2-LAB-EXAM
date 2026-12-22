@@ -1,0 +1,14 @@
+{
+    
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Hotel Room Booking Application - Express REST API and MongoDB Queries",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": {
+    "start": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
